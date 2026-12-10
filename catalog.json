@@ -897,6 +897,14 @@
       "recovery": [
         {
           "via": "wayback",
+          "url": "https://web.archive.org/web/20261210055452/https://www.ncsc.org/explore-court-caseload-data",
+          "authenticity": "timestamped",
+          "permission": "ok",
+          "captured": "2026-12-10",
+          "notes": "Recorded by scripts/capture_archives.py on 2026-12-10: a capture it requested from Save Page Now."
+        },
+        {
+          "via": "wayback",
           "url": "https://web.archive.org/web/20260515200137/https://www.ncsc.org/explore-court-caseload-data",
           "authenticity": "timestamped",
           "permission": "ok",
