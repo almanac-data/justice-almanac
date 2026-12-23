@@ -113,6 +113,14 @@
       "recovery": [
         {
           "via": "wayback",
+          "url": "https://web.archive.org/web/20261223205422/https://bjs.ojp.gov/data-collection/national-prisoner-statistics-nps",
+          "authenticity": "timestamped",
+          "permission": "ok",
+          "captured": "2026-12-23",
+          "notes": "Recorded by scripts/capture_archives.py on 2026-12-23: a capture it requested from Save Page Now."
+        },
+        {
+          "via": "wayback",
           "url": "https://web.archive.org/web/20260920054725/https://bjs.ojp.gov/data-collection/national-prisoner-statistics-nps",
           "authenticity": "timestamped",
           "permission": "ok",
