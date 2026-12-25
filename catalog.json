@@ -41,7 +41,7 @@
       "status_since": "2026-10-31",
       "status_source": "curator",
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://bjs.ojp.gov/data-collection/ncvs",
@@ -103,7 +103,7 @@
       "status_since": "2026-10-31",
       "status_source": "curator",
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://bjs.ojp.gov/data-collection/national-prisoner-statistics-nps",
@@ -180,7 +180,7 @@
         "lead_algo": "sha256"
       },
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://www.justice.gov/opa/pr/attorney-general-pamela-bondi-releases-first-phase-declassified-epstein-files",
@@ -253,7 +253,7 @@
         "lead_algo": "sha256"
       },
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://www.justice.gov/epstein/doj-disclosures",
@@ -325,7 +325,7 @@
         "lead_algo": "sha256"
       },
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://www.justice.gov/epstein",
@@ -394,7 +394,7 @@
         "lead_algo": "sha256"
       },
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://oig.justice.gov/reports/investigation-and-review-federal-bureau-prisons-custody-care-and-supervision-jeffrey",
@@ -464,7 +464,7 @@
         "lead_algo": "sha256"
       },
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://www.justice.gov/opr/page/file/1336471/dl",
@@ -529,7 +529,7 @@
       "status_since": "2026-10-31",
       "status_source": "curator",
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://ec.europa.eu/eurostat/web/crime/database",
@@ -592,10 +592,10 @@
       "status_since": "2026-10-31",
       "status_source": "curator",
       "observed": {
-        "checked": "2026-12-19",
-        "reachable": true,
-        "http_status": 200,
-        "final_url": "https://cde.ucr.cjis.gov/",
+        "checked": "2026-12-25",
+        "reachable": false,
+        "http_status": null,
+        "final_url": null,
         "redirect_chain": [],
         "fingerprint_result": "no-baseline"
       },
@@ -652,7 +652,7 @@
       "status_since": "2026-11-01",
       "status_source": "curator",
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/le/uof",
@@ -712,7 +712,7 @@
       "status_since": "2026-10-31",
       "status_source": "curator",
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://vault.fbi.gov/records-regarding-the-review-of-the-investigative-holdings-related-to-jeffrey-epstein",
@@ -772,7 +772,7 @@
       "status_since": "2026-10-31",
       "status_source": "curator",
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://vault.fbi.gov/jeffrey-epstein",
@@ -835,7 +835,7 @@
       "status_since": "2026-10-31",
       "status_source": "curator",
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://www.fjc.gov/research/idb",
@@ -895,7 +895,7 @@
       "status_since": "2026-11-01",
       "status_source": "curator",
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://www.ncsc.org/explore-court-caseload-data",
@@ -964,7 +964,7 @@
       "status_since": "2026-10-31",
       "status_source": "curator",
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://www.courtlistener.com/docket/4355835/giuffre-v-maxwell/",
@@ -1025,7 +1025,7 @@
       "status_since": "2026-10-31",
       "status_source": "curator",
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://www.courtlistener.com/docket/17318376/united-states-v-maxwell/",
@@ -1089,7 +1089,7 @@
       "status_since": "2026-10-31",
       "status_source": "curator",
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://data.police.uk/",
@@ -1153,7 +1153,7 @@
       "status_since": "2026-07-01",
       "status_source": "curator",
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://data.unodc.org/",
@@ -1217,7 +1217,7 @@
       "status_since": "2026-10-31",
       "status_source": "curator",
       "observed": {
-        "checked": "2026-12-19",
+        "checked": "2026-12-25",
         "reachable": true,
         "http_status": 200,
         "final_url": "https://www.ussc.gov/research/datafiles/commission-datafiles",
